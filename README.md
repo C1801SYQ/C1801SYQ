@@ -1,31 +1,27 @@
-# <img src="./mark.svg" width="32" height="32" alt=""> C1801SYQ
+# C1801SYQ
 
-**Robotics, reinforcement learning and applied AI · 机器人、强化学习与智能应用**
+I build robot design tools and study motion control. I’m interested in how a change to a single joint can affect a robot’s stride.
 
-[Explore my interactive portfolio](https://c1801syq.github.io/) · [中文作品集](https://c1801syq.github.io/zh.html)
+我做机器人设计工具，也研究运动控制。我很好奇，改动一个关节，机器人的步态会怎么变？
 
-## [构型 · Robot design workbench](https://github.com/C1801SYQ/idea2)
+[Personal site](https://c1801syq.github.io/) · [中文主页](https://c1801syq.github.io/zh.html)
 
-I built an offline workbench that turns a Chinese description into a parametric robot model. Inspect the parts, assemble a two-link arm in seven steps, then export STEP, URDF or SDF.
+## Robotics · 机器人
 
-我做的离线工作台能把中文描述转成参数化机器人模型。可以逐件查看零件，分七步装好二连杆机械臂，再导出 CAD 和仿真文件。
+I work on bipedal locomotion for **G1 and H2** and quadrupedal locomotion for **Go2**. My [G1 running project](https://github.com/C1801SYQ/g1_running) adapts Zolkin1/robot_rl and fan-ziqi/rl_sar for reinforcement learning and steering tests in MuJoCo.
 
-## G1 · H2 · Go2
+我做 **G1、H2** 人形机器人的双足运动训练，也做 **Go2** 四足机器人的运动训练。G1 跑步项目基于上述两个框架改编，用强化学习训练跑步策略，在 MuJoCo 里测试航向修正。
 
-**Locomotion training · 运动训练**
+[构型 · Gouxing](https://github.com/C1801SYQ/idea2) is my offline robot design workbench. 用中文描述一台机器人，调整连杆、检查装配，再导出 STEP、URDF 或 SDF。
 
-I train G1 and H2 humanoids for bipedal motion and Go2 for quadrupedal locomotion. My [G1 running project](https://github.com/C1801SYQ/g1_running) adapts Zolkin1/robot_rl and fan-ziqi/rl_sar for a 29-DOF running policy, with steering tests in MuJoCo.
+<details>
+<summary>Workbench screenshot · 构型工作台截图</summary>
 
-我做 G1、H2 人形机器人的双足运动训练和 Go2 四足机器人的运动训练。[G1 跑步项目](https://github.com/C1801SYQ/g1_running)基于上述两个框架改编，用强化学习训练 29 自由度跑步策略，在 MuJoCo 仿真里测试航向修正。
+[![The Gouxing workbench showing a two-link robot arm · 构型工作台中的二连杆机械臂](https://c1801syq.github.io/workbench.png)](https://github.com/C1801SYQ/idea2/blob/2210fa865d71c7a9e6d6e25d5b323d12a8477e6c/examples/workbench.png)
 
-<img src="https://c1801syq.github.io/stride.svg" width="500" alt="G1 and H2 humanoids and the Go2 quadruped · G1、H2 人形与 Go2 四足机器人示意图">
+</details>
 
-*Concept illustration · 机型示意图*
-
-## More projects · 更多项目
-
-- **[小予 · SoulCompanion AI](https://github.com/C1801SYQ/SoulCompanion-AI)** combines visual, voice and environmental cues to drive light and motion. 这个陪伴机器人研究原型用呼吸灯与头部动作回应多模态信号。
-- **[Highway lane changes · 高速变道仿真](https://github.com/C1801SYQ/highway-lane-change)** compares DQN and PPO in simulated traffic. 我在车道封闭和前车急刹等场景中对比两种策略的变道决策。
+I also explore applied AI through [Xiaoyu, a companion robot prototype · 小予陪伴机器人原型](https://github.com/C1801SYQ/SoulCompanion-AI) and [a highway lane-change simulation · 高速变道仿真](https://github.com/C1801SYQ/highway-lane-change).
 
 <details>
 <summary>ROS contributions · ROS 开源贡献</summary>
