@@ -1,24 +1,13 @@
-<div align="center">
+# <img src="./mark.svg" width="32" height="32" alt=""> C1801SYQ
 
-# Hi, I'm Xinyu He · 何鑫渝
+**[Personal website](https://c1801syq.github.io/) · [中文主页](https://c1801syq.github.io/zh.html)**
 
-Robotics · Reinforcement Learning · Embodied Intelligence
+I contribute to ROS tools for working with robot sensor data. I’m also interested in humanoid locomotion and reinforcement learning.
 
-</div>
+我为 ROS 开源项目贡献代码和文档，主要关注机器人运行记录和传感器数据的处理。我也对人形机器人运动控制和强化学习感兴趣。
 
-## 关于我
+## Selected contributions · 已合并的贡献
 
-北京邮电大学机器人工程专业本科生，关注人形机器人运动控制、强化学习与具身智能。
-
-喜欢动手实践，探索从仿真到真实机器人的过程，在学习与尝试中不断进步。
-
-## About me
-
-I'm an undergraduate studying Robotics Engineering at Beijing University of Posts and Telecommunications (BUPT), interested in humanoid locomotion, reinforcement learning, and embodied intelligence.
-
-I enjoy hands-on engineering and exploring how to bring robots from simulation to the real world.
-
----
-
-**Tools / 常用工具**  
-Python · C++ · ROS / ROS2 · Isaac Sim · MuJoCo · SolidWorks
+- **[rqt_bag #258](https://github.com/ros-visualization/rqt_bag/pull/258)** · Added export by topic and time range so a few seconds of a recording can be shared on their own.
+- **[perception_pcl #563](https://github.com/ros-perception/perception_pcl/pull/563)** · Fixed conversion and concatenation of empty point clouds and added regression tests.
+- **[nmea_navsat_driver #201](https://github.com/ros-drivers/nmea_navsat_driver/pull/201)** · Updated the ROS 1 guide with an example for checking GPS output without a receiver.
