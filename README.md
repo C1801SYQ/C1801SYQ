@@ -12,16 +12,20 @@ I work on bipedal locomotion for **G1 and H2** and quadrupedal locomotion for **
 
 我做 **G1、H2** 人形机器人的双足运动训练，也做 **Go2** 四足机器人的运动训练。G1 跑步项目基于上述两个框架改编，用强化学习训练跑步策略，在 MuJoCo 里测试航向修正。
 
-[构型 · Gouxing](https://github.com/C1801SYQ/idea2) is my offline robot design workbench. 用中文描述一台机器人，调整连杆、检查装配，再导出 STEP、URDF 或 SDF。
+I built [Robot Design Studio · 构型](https://github.com/C1801SYQ/idea2) to turn a description in Chinese into a robot model offline. I can adjust link lengths, check the assembly and export STEP, URDF or SDF files.
+
+在构型里，用中文描述一台机器人，就能离线生成模型、调整连杆、检查装配，再导出 STEP、URDF 或 SDF。
 
 <details>
-<summary>Workbench screenshot · 构型工作台截图</summary>
+<summary>Robot Design Studio screenshot · 构型工作台截图</summary>
 
-[![The Gouxing workbench showing a two-link robot arm · 构型工作台中的二连杆机械臂](https://c1801syq.github.io/workbench.png)](https://github.com/C1801SYQ/idea2/blob/2210fa865d71c7a9e6d6e25d5b323d12a8477e6c/examples/workbench.png)
+[![A two-link arm in Robot Design Studio · 构型工作台中的二连杆机械臂](https://c1801syq.github.io/workbench.png)](https://github.com/C1801SYQ/idea2/blob/2210fa865d71c7a9e6d6e25d5b323d12a8477e6c/examples/workbench.png)
 
 </details>
 
-I also explore applied AI through [Xiaoyu, a companion robot prototype · 小予陪伴机器人原型](https://github.com/C1801SYQ/SoulCompanion-AI) and [a highway lane-change simulation · 高速变道仿真](https://github.com/C1801SYQ/highway-lane-change).
+With [Soul Companion · 小予](https://github.com/C1801SYQ/SoulCompanion-AI), I’m exploring how a robot can respond to voices and gestures through light and movement. I also compare driving policies in [a highway lane-change simulation · 高速变道仿真](https://github.com/C1801SYQ/highway-lane-change).
+
+我在小予陪伴机器人原型上尝试用灯光和动作回应声音与手势，也在高速变道仿真中比较不同的驾驶策略。
 
 <details>
 <summary>ROS contributions · ROS 开源贡献</summary>
