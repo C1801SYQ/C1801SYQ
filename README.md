@@ -1,8 +1,8 @@
-﻿# C1801SYQ
+# C1801SYQ
 
 I build robot design tools and study motion control. I am interested in how a change to a single joint can affect a robot’s stride.
 
-我构建设计机器人工具，也研究运动控制。我关心改变一个关节后，机器人的步态会怎样变化。
+我做机器人设计工具，也研究人形和四足机器人的运动控制。我关心改变一个关节后，机器人的步态会怎样变化。
 
 - [Personal site · English](https://c1801syq.github.io/)
 - [个人站 · 中文](https://c1801syq.github.io/zh.html)
@@ -23,9 +23,9 @@ With [Soul Companion](https://github.com/C1801SYQ/SoulCompanion-AI), I am explor
 
 ## Motion / Video · 运动 / 视频
 
-The personal site includes two user-provided recordings. One is a humanoid stair-climbing **simulation** and the other is a quadruped prototype **field demonstration**. The site labels the distinction, uses compressed H.264 MP4 copies with posters and native controls, and makes no performance claim from either clip. An optional instrumental stage ambience is available with an explicit play control and never starts automatically. See [`MEDIA.md`](https://github.com/C1801SYQ/C1801SYQ.github.io/blob/main/MEDIA.md) for encoding, file sizes, source notes, limitations and SHA-256 values.
+The personal site includes a humanoid stair-climbing **simulation** and a quadruped prototype **field demonstration**. The page labels the distinction and offers optional stage ambience with an explicit play control.
 
-个人站包含两段用户提供的视频。一段是人形机器人上楼梯的**仿真**，另一段是四足机器人原型的**现场演示**。页面明确区分两者，使用带 poster 和原生控件的压缩 H.264 MP4，不从视频推导性能结论。站点还提供可选的 instrumental 剧场氛围音乐，必须由访客主动播放，不会自动启动。编码、文件大小、来源说明、限制和 SHA-256 记录在 [`MEDIA.md`](https://github.com/C1801SYQ/C1801SYQ.github.io/blob/main/MEDIA.md)。
+个人站包含人形机器人上楼梯的**仿真**和四足机器人原型的**现场演示**。页面明确区分两者，也提供需要主动播放的可选剧场氛围音乐。
 
 <details>
 <summary>ROS contributions · ROS 开源贡献</summary>
